@@ -1,5 +1,7 @@
 # X Hook Editor
 
+![X Hook Editor — Write the useful part first. Three openings, one honest hook.](assets/banner.jpg)
+
 **Write the useful part first.** An open-source agent skill that helps you turn a real idea into a specific, honest X post someone might save or share. It does not post for you.
 
 ## Install
